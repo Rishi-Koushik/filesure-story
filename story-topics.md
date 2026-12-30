@@ -56,7 +56,7 @@ The 5% and doubling limits are our own choices and can be changed.
 | C4 | A wrong unit label | Figure is about 100 times out of line | The filing says sales were ₹8.91 lakh. That doesn't fit the years around it, so we read it as ₹8.91 crore. |
 | C5 | An impossible date | Events in an order that can't happen | The filing dates the repayment to June 2019, before the loan was registered. Its place in the filing list suggests June 2023. |
 | C6 | Missing owner records | No annual return for a year | We don't know exactly when the new owners joined. |
-| C7 | Two filings disagree | Same ID or year, different figures, neither marked as revised | Two filings give different sales for this year. We show the later one. *(made-up example)* |
+| C7 | Two filings disagree | Same ID or year, different figures, neither marked as revised | Two filings give different sales for this year. We show both and leave the year blank. *(made-up example)* |
 | C8 | Something can't be read | A field is missing or invalid, or the form is unknown | One filing couldn't be read, so it isn't part of this story. *(made-up example)* |
 
 Converted units, reformatted dates and exact duplicates need no story. List them in a "What we tidied up" note.

@@ -73,7 +73,7 @@ Pick one sales topic and one profit topic for each beat/year. Add B10 or B11 if 
 | C4 | A wrong unit label | Figure is about 100 times out of line | Someone scribbled the numbers in the wrong sizes—lakh instead of crore—so we read them as crore. |
 | C5 | An impossible date | Events in an order that can't happen | Beaver tapped his paw on the final receipt. "You paid me in June 2019—before I even lent it?" Looking at the pile, it was likely June 2023. |
 | C6 | Missing owner records | No annual return for a year | Five animals now owned the shop, though no one knew when the newcomers moved in. |
-| C7 | Two filings disagree | Same ID or year, different figures, neither marked as revised | Two pages argued over the same year's sales, so we went with the newer page. *(made-up example)* |
+| C7 | Two filings disagree | Same ID or year, different figures, neither marked as revised | Two pages argued over the same year's numbers, so we left that year blank. *(made-up example)* |
 | C8 | Something can't be read | A field is missing or invalid, or the form is unknown | One torn page couldn't be read, so we left it out of the tale. *(made-up example)* |
 
 *Converted units, reformatted dates and exact duplicates need no story. List them in a "What we tidied up" note.*
