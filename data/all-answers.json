@@ -1,0 +1,340 @@
+{
+  "test-01.json": {
+    "mistakes": [
+      {
+        "filing_id": "F003",
+        "what_is_wrong": "Director 'Suresh Menon' resigned, but there is no filing showing he ever joined.",
+        "correct_value": "cannot be known"
+      },
+      {
+        "filing_id": "F004",
+        "what_is_wrong": "Impossible shareholder count: 0 shareholders for an active private limited company (minimum is 2).",
+        "correct_value": "cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2017-18": {
+        "sales": 30.0,
+        "profit": 1.2
+      },
+      "2018-19": {
+        "sales": 65.0,
+        "profit": 5.5
+      }
+    }
+  },
+  "test-02.json": {
+    "mistakes": [
+      {
+        "filing_id": "F004",
+        "what_is_wrong": "Exact duplicate of F003 (same form, date, year, and figures).",
+        "correct_value": "remove duplicate; keep F003"
+      },
+      {
+        "filing_id": null,
+        "what_is_wrong": "Missing AOC-4 accounts for financial year 2018-19.",
+        "correct_value": "cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F006",
+        "note": "Two AOC-4 filings for 2019-20, but F006 is explicitly marked revised: true, so it legitimately replaces F005."
+      }
+    ],
+    "financials_in_lakh": {
+      "2016-17": {
+        "sales": 64.0,
+        "profit": 4.8
+      },
+      "2017-18": {
+        "sales": 112.0,
+        "profit": 9.5
+      },
+      "2018-19": {
+        "sales": null,
+        "profit": null
+      },
+      "2019-20": {
+        "sales": 225.0,
+        "profit": 16.5
+      },
+      "2020-21": {
+        "sales": 270.0,
+        "profit": 24.0
+      }
+    }
+  },
+  "test-03.json": {
+    "mistakes": [
+      {
+        "filing_id": "F006",
+        "what_is_wrong": "Wrong unit label: 'lakh' instead of 'crore' (100x too small relative to adjacent years).",
+        "correct_value": "revenue: 230.0 lakh (2.30 crore), profit: 21.0 lakh (0.21 crore)"
+      },
+      {
+        "filing_id": "F007",
+        "what_is_wrong": "Impossible event_date: loan repayment dated 2019-05-02 is before the loan was registered (2020-02-01).",
+        "correct_value": "likely 2022-05-02 (filed 2022-05-10), exact day cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2017-18": {
+        "sales": 85.0,
+        "profit": 5.2
+      },
+      "2018-19": {
+        "sales": 140.0,
+        "profit": 11.4
+      },
+      "2019-20": {
+        "sales": 195.0,
+        "profit": 16.0
+      },
+      "2020-21": {
+        "sales": 230.0,
+        "profit": 21.0
+      },
+      "2021-22": {
+        "sales": 285.0,
+        "profit": 29.0
+      }
+    }
+  },
+  "test-04.json": {
+    "mistakes": [
+      {
+        "filing_id": "F008",
+        "what_is_wrong": "Impossible filed_on date: annual accounts for 2019-20 were filed on 2020-01-15, before the financial year ended (2020-03-31).",
+        "correct_value": "cannot be known (likely late 2020 or early 2021)"
+      }
+    ],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F007",
+        "note": "Unit switches from lakh to crore starting 2018-19; numbers remain consistent."
+      }
+    ],
+    "financials_in_lakh": {
+      "2013-14": {
+        "sales": 110.0,
+        "profit": 8.0
+      },
+      "2014-15": {
+        "sales": 145.0,
+        "profit": 11.5
+      },
+      "2015-16": {
+        "sales": 180.0,
+        "profit": 14.0
+      },
+      "2016-17": {
+        "sales": 220.0,
+        "profit": 19.0
+      },
+      "2017-18": {
+        "sales": 260.0,
+        "profit": 22.0
+      },
+      "2018-19": {
+        "sales": 310.0,
+        "profit": 28.0
+      },
+      "2019-20": {
+        "sales": 295.0,
+        "profit": 15.0
+      },
+      "2020-21": {
+        "sales": 340.0,
+        "profit": 30.0
+      },
+      "2021-22": {
+        "sales": 410.0,
+        "profit": 38.0
+      },
+      "2022-23": {
+        "sales": 485.0,
+        "profit": 45.0
+      },
+      "2023-24": {
+        "sales": 550.0,
+        "profit": 52.0
+      },
+      "2024-25": {
+        "sales": 620.0,
+        "profit": 61.0
+      }
+    }
+  },
+  "test-05.json": {
+    "mistakes": [],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F003",
+        "note": "Revenue jumped 16x from 5.0 lakh to 80.0 lakh because 2019-20 was only ~6 weeks long."
+      },
+      {
+        "filing_id": "F004",
+        "note": "Profit (140.0 lakh) exceeds operating revenue (95.0 lakh) due to a documented one-time IP sale."
+      }
+    ],
+    "financials_in_lakh": {
+      "2019-20": {
+        "sales": 5.0,
+        "profit": -2.0
+      },
+      "2020-21": {
+        "sales": 80.0,
+        "profit": 12.0
+      },
+      "2021-22": {
+        "sales": 95.0,
+        "profit": 140.0
+      },
+      "2022-23": {
+        "sales": 110.0,
+        "profit": 18.0
+      }
+    }
+  },
+  "test-06.json": {
+    "mistakes": [
+      {
+        "filing_id": "F004",
+        "what_is_wrong": "Revenue field is unreadable ('N/A') instead of a number.",
+        "correct_value": "cannot be known"
+      },
+      {
+        "filing_id": "F005",
+        "what_is_wrong": "Unknown form code 'XYZ-99'.",
+        "correct_value": "cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F006",
+        "note": "Partial loan repayment (35.0 lakh of 60.0 lakh) is valid."
+      }
+    ],
+    "financials_in_lakh": {
+      "2018-19": {
+        "sales": 48.0,
+        "profit": 2.5
+      },
+      "2019-20": {
+        "sales": null,
+        "profit": 6.1
+      },
+      "2020-21": {
+        "sales": 92.0,
+        "profit": 8.4
+      }
+    }
+  },
+  "test-07.json": {
+    "mistakes": [
+      {
+        "filing_id": "F003",
+        "what_is_wrong": "Duplicate filing ID 'F003' used for two completely different filings (CHG-1 and AOC-4).",
+        "correct_value": "reassign unique ID to one of them"
+      },
+      {
+        "filing_id": "F004",
+        "what_is_wrong": "Loan repayment amount (65.0 lakh) exceeds the registered loan amount (40.0 lakh).",
+        "correct_value": "cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2018-19": {
+        "sales": 70.0,
+        "profit": 4.0
+      },
+      "2019-20": {
+        "sales": 115.0,
+        "profit": 9.0
+      },
+      "2020-21": {
+        "sales": 148.0,
+        "profit": 13.5
+      }
+    }
+  },
+  "test-08.json": {
+    "mistakes": [
+      {
+        "filing_id": "F003 / F004",
+        "what_is_wrong": "Two conflicting AOC-4 filings for 2020-21, neither marked revised.",
+        "correct_value": "cannot be known (later filing F004 has 142.0 / 11.2)"
+      },
+      {
+        "filing_id": "F005",
+        "what_is_wrong": "Impossible negative revenue (-190.0 lakh) while profit is positive (+15.0 lakh).",
+        "correct_value": "likely 190.0 lakh (sign error)"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2019-20": {
+        "sales": 55.0,
+        "profit": -8.0
+      },
+      "2020-21": {
+        "sales": null,
+        "profit": null
+      },
+      "2021-22": {
+        "sales": 190.0,
+        "profit": 15.0
+      }
+    }
+  },
+  "test-09.json": {
+    "mistakes": [],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F007",
+        "note": "Unit switches from 'lakh' to 'crore' starting 2020-21; values (1.65 crore = 165 lakh) are completely consistent."
+      }
+    ],
+    "financials_in_lakh": {
+      "2018-19": {
+        "sales": 42.5,
+        "profit": -4.2
+      },
+      "2019-20": {
+        "sales": 98.0,
+        "profit": 6.5
+      },
+      "2020-21": {
+        "sales": 165.0,
+        "profit": 14.0
+      },
+      "2021-22": {
+        "sales": 240.0,
+        "profit": 28.0
+      },
+      "2022-23": {
+        "sales": 310.0,
+        "profit": 41.0
+      }
+    }
+  },
+  "test-10.json": {
+    "mistakes": [],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F002",
+        "note": "Very short first financial year (Jan-Mar 2024) with only 2 total filings and a small loss; no trend can be computed yet."
+      }
+    ],
+    "financials_in_lakh": {
+      "2023-24": {
+        "sales": 12.4,
+        "profit": -1.8
+      }
+    }
+  }
+}

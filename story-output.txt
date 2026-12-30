@@ -1,0 +1,109 @@
+Tarangini Packaging Private Limited
+
+
+PAGE 1: THE STORY
+
+The little shop that started with ₹1 lakh and reached ₹11.25 crore in sales—with a big stumble and a messy ledger along the way. [S1001, S1266]
+
+In July 2016, Sparrow and Badger opened a tiny box shop with a single ₹1 lakh seed. [S1001] The first page of the ledger was a hard one: ₹18.4 lakh sold, ₹3.1 lakh lost. [S1014] The till learned a faster song. Sales went past ₹2 crore. [S1081]
+
+BUT the path got steep in 2019-20. [S1129] "Bring it back," said Beaver, and handed over ₹1.2 crore. [S1102] Fewer footprints, lighter jar. The shop lost ₹22.6 lakh. [S1129, S1081] Soon it was 2020-21. Badger went down the lane as Fox came up it. [S1130, S1131]
+
+The ink blot burped. A year of accounts was missing. [S1129, S1171] There were eraser crumbs on one page and a wrong label on another. [S1171, S1166, S1239]
+
+"Paid back in June 2019?" Beaver checked the calendar. "I hadn't lent it yet!" It was probably June 2023. [S1190, S1102]
+
+And the shop that opened with ₹1 lakh? In 2024-25, it sold ₹11.25 crore, keeping ₹9 of every ₹100 sold. [S1001, S1266]
+
+The box shop stood for Tarangini Packaging (Sparrow = Meera Joshi, Badger = Arvind Rao, Fox = Farah Khan, Beaver = Sample Bank).
+
+
+PAGE 2: YEAR BY YEAR
+
+2016-17
+- Meera Joshi and Arvind Rao started the company on 11 July 2016 with ₹1 lakh. [S1001]
+- First accounts, covering only part of a year: sales of ₹18.4 lakh. [S1014]
+- Made a loss of ₹3.1 lakh. [S1014]
+- The company had 2 owners. [S1015]
+
+2017-18
+- Sales were 5.2 times the year before, at ₹96.4 lakh. That first year lasted only about 9 months. [S1042, S1014, S1001]
+- First profit: ₹4.1 lakh. [S1042]
+- The company still had 2 owners. [S1043, S1015]
+
+2018-19
+- Sales were 2.2 times the year before, at ₹2.15 crore. [S1081, S1042]
+- Profit rose from ₹4.1 lakh to ₹18.2 lakh. [S1081, S1042]
+- Sales passed ₹1 crore for the first time on file. [S1081]
+- Sold 15,000 new shares on 15 February 2019 and raised ₹45 lakh. [S1077]
+
+2019-20
+- Sales fell 8%, to ₹1.98 crore. [S1129, S1081]
+- Profit turned into a loss of ₹22.6 lakh. [S1129, S1081]
+- Registered a ₹1.2 crore loan from Sample Bank on 20 January 2020. [S1102]
+
+2020-21
+- There are no accounts for this year, so sales and profit are unknown. [S1129, S1171]
+- Arvind Rao left as a director and Farah Khan joined on 2 December 2020. [S1130, S1131]
+
+2021-22
+- Sales were ₹4.13 crore, compared with ₹1.98 crore in 2019-20. [S1171, S1129]
+- Back in profit, at ₹29.8 lakh. [S1171, S1129]
+- These are revised accounts. The first version said sales of ₹4.03 crore and a profit of ₹31.5 lakh. [S1171, S1166]
+
+2022-23
+- Sales grew 55%, to ₹6.38 crore. [S1204, S1171]
+- Profit rose from ₹29.8 lakh to ₹54 lakh. [S1204, S1171]
+- The company had 5 owners, compared with 2 in 2017-18. [S1205, S1043]
+- The filings don't show exactly when the owners changed. [S1043, S1205]
+
+2023-24
+- Sales grew 40%, to ₹8.91 crore. [S1239, S1204]
+- Profit rose from ₹54 lakh to ₹77 lakh. [S1239, S1204]
+- The filing says sales were ₹8.91 lakh. That doesn't fit the years around it, so we read it as ₹8.91 crore. [S1239]
+- Paid back the full ₹1.2 crore to Sample Bank. [S1190]
+- The “Loan repaid” filing is dated 30 June 2019, before the loan was registered. That can't be right. Its place in the filing list suggests 30 June 2023. [S1190]
+
+2024-25
+- Sales grew 26%, to ₹11.25 crore. [S1266, S1239]
+- Profit rose from ₹77 lakh to ₹1.02 crore. [S1266, S1239]
+- Sales passed ₹10 crore for the first time on file. [S1266]
+- No other events are on file for this year. [S1266]
+
+
+PROFIT OR LOSS (₹ lakh)
+
+2016-17  −3.1
+2017-18  +4.1
+2018-19  +18.2
+2019-20  −22.6
+2020-21  no accounts
+2021-22  +29.8
+2022-23  +54
+2023-24  +77
+2024-25  +102.3
+
+
+WHAT WE FIXED, GUESSED OR DON'T KNOW
+
+Fixed
+- Dates written in a different style were rewritten to match the rest. [S1081]
+- Accounts came in different units. All amounts are now shown in lakh and crore. [S1014, S1204]
+- The same filing was listed more than once. We counted it once. [S1081]
+- The 2021-22 accounts were revised. We used the new figures: sales of ₹4.13 crore and a profit of ₹29.8 lakh, instead of ₹4.03 crore and a profit of ₹31.5 lakh. [S1166, S1171]
+- Small note: this filing's date is 41 days out of step with its ID. We kept the date. [S1129]
+
+Our best guess
+- The 2023-24 accounts say sales were ₹8.91 lakh, about 100 times out of line with the years around them. We think the unit is wrong and read it as ₹8.91 crore. Profit was corrected the same way. [S1239]
+- The “Loan repaid” filing is dated 30 June 2019, before the loan was registered. Its place in the filing list suggests 30 June 2023, so we used that. [S1190, S1102]
+
+We don't know
+- There are no accounts for 2020-21. We left the gap empty and did not estimate it. [S1129, S1171]
+
+Also good to know
+- There are no annual returns for 2018-19 to 2021-22 and 2023-24 to 2024-25, so we don't know the number of owners in those years. [S1015, S1043, S1205]
+
+
+HOW SURE WE ARE
+
+One year of accounts is missing, one set of accounts was revised, one unit was corrected and one date looks wrong.

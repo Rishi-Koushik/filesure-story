@@ -1,0 +1,908 @@
+{
+  "test-01.json": {
+    "company": {
+      "name": "Nilgiri Tea Machinery Private Limited",
+      "cin": "U29253TN2017PTC118765",
+      "incorporated": "2017-11-11",
+      "state": "Tamil Nadu",
+      "industry": "Industrial Machinery"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2017-11-11",
+        "financial_year": "2017-18",
+        "data": {
+          "directors_appointed": [
+            "Ramesh Iyer",
+            "Lakshmi Narayanan"
+          ],
+          "paid_up_capital_lakh": 8.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2018-09-25",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 30.0,
+          "profit": 1.2,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "DIR-12",
+        "filed_on": "2019-04-18",
+        "financial_year": "2019-20",
+        "data": {
+          "director_resigned": "Suresh Menon",
+          "event_date": "2019-04-10"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "MGT-7",
+        "filed_on": "2019-10-15",
+        "financial_year": "2018-19",
+        "data": {
+          "shareholders": 0
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2019-09-28",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": 65.0,
+          "profit": 5.5,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-02.json": {
+    "company": {
+      "name": "Malabar Spice Exports Private Limited",
+      "cin": "U15490KL2016PTC041209",
+      "incorporated": "2016-08-22",
+      "state": "Kerala",
+      "industry": "Food Processing & Exports"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2016-08-22",
+        "financial_year": "2016-17",
+        "data": {
+          "directors_appointed": [
+            "Ananya Nair",
+            "Joseph Mathew"
+          ],
+          "paid_up_capital_lakh": 15.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2017-09-15",
+        "financial_year": "2016-17",
+        "data": {
+          "revenue": 64.0,
+          "profit": 4.8,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2018-09-20",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 112.0,
+          "profit": 9.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2018-09-20",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 112.0,
+          "profit": 9.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2020-10-10",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 210.0,
+          "profit": 18.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F006",
+        "form": "AOC-4",
+        "filed_on": "2021-01-12",
+        "financial_year": "2019-20",
+        "revised": true,
+        "data": {
+          "revenue": 225.0,
+          "profit": 16.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F007",
+        "form": "AOC-4",
+        "filed_on": "2021-10-02",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 270.0,
+          "profit": 24.0,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-03.json": {
+    "company": {
+      "name": "Deccan Precision Gears Private Limited",
+      "cin": "U29130MH2017PTC298441",
+      "incorporated": "2017-04-03",
+      "state": "Maharashtra",
+      "industry": "Automotive Components"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2017-04-03",
+        "financial_year": "2017-18",
+        "data": {
+          "directors_appointed": [
+            "Nitin Gokhale",
+            "Prakash Patil"
+          ],
+          "paid_up_capital_lakh": 20.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2018-09-28",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 85.0,
+          "profit": 5.2,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2019-09-25",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": 140.0,
+          "profit": 11.4,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "CHG-1",
+        "filed_on": "2020-02-14",
+        "financial_year": "2019-20",
+        "data": {
+          "lender": "Sahyadri Bank",
+          "amount": 90.0,
+          "unit": "lakh",
+          "event_date": "2020-02-01"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2020-11-30",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 1.95,
+          "profit": 0.16,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F006",
+        "form": "AOC-4",
+        "filed_on": "2021-10-18",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 2.3,
+          "profit": 0.21,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F007",
+        "form": "CHG-4",
+        "filed_on": "2022-05-10",
+        "financial_year": "2022-23",
+        "data": {
+          "lender": "Sahyadri Bank",
+          "amount": 90.0,
+          "unit": "lakh",
+          "event_date": "2019-05-02"
+        }
+      },
+      {
+        "id": "F008",
+        "form": "AOC-4",
+        "filed_on": "2022-09-29",
+        "financial_year": "2021-22",
+        "data": {
+          "revenue": 2.85,
+          "profit": 0.29,
+          "unit": "crore"
+        }
+      }
+    ]
+  },
+  "test-04.json": {
+    "company": {
+      "name": "Sutlej Textile Mills Private Limited",
+      "cin": "U17111PB2013PTC038123",
+      "incorporated": "2013-04-01",
+      "state": "Punjab",
+      "industry": "Textiles"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2013-04-01",
+        "financial_year": "2013-14",
+        "data": {
+          "directors_appointed": [
+            "Harpreet Singh",
+            "Manjit Kaur"
+          ],
+          "paid_up_capital_lakh": 50.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2014-09-20",
+        "financial_year": "2013-14",
+        "data": {
+          "revenue": 110.0,
+          "profit": 8.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2015-09-22",
+        "financial_year": "2014-15",
+        "data": {
+          "revenue": 145.0,
+          "profit": 11.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2016-09-18",
+        "financial_year": "2015-16",
+        "data": {
+          "revenue": 180.0,
+          "profit": 14.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2017-09-25",
+        "financial_year": "2016-17",
+        "data": {
+          "revenue": 220.0,
+          "profit": 19.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F006",
+        "form": "AOC-4",
+        "filed_on": "2018-09-27",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 260.0,
+          "profit": 22.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F007",
+        "form": "AOC-4",
+        "filed_on": "2019-09-24",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": 3.1,
+          "profit": 0.28,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F008",
+        "form": "AOC-4",
+        "filed_on": "2020-01-15",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 2.95,
+          "profit": 0.15,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F009",
+        "form": "AOC-4",
+        "filed_on": "2021-10-12",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 3.4,
+          "profit": 0.3,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F010",
+        "form": "AOC-4",
+        "filed_on": "2022-09-29",
+        "financial_year": "2021-22",
+        "data": {
+          "revenue": 4.1,
+          "profit": 0.38,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F011",
+        "form": "AOC-4",
+        "filed_on": "2023-09-28",
+        "financial_year": "2022-23",
+        "data": {
+          "revenue": 4.85,
+          "profit": 0.45,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F012",
+        "form": "AOC-4",
+        "filed_on": "2024-09-25",
+        "financial_year": "2023-24",
+        "data": {
+          "revenue": 5.5,
+          "profit": 0.52,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F013",
+        "form": "AOC-4",
+        "filed_on": "2025-09-26",
+        "financial_year": "2024-25",
+        "data": {
+          "revenue": 6.2,
+          "profit": 0.61,
+          "unit": "crore"
+        }
+      }
+    ]
+  },
+  "test-05.json": {
+    "company": {
+      "name": "Hooghly Maritime Tech Private Limited",
+      "cin": "U72900WB2020PTC238901",
+      "incorporated": "2020-02-18",
+      "state": "West Bengal",
+      "industry": "Marine Software"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2020-02-18",
+        "financial_year": "2019-20",
+        "data": {
+          "directors_appointed": [
+            "Sourav Chatterjee",
+            "Rima Sen"
+          ],
+          "paid_up_capital_lakh": 10.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2020-11-12",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 5.0,
+          "profit": -2.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2021-10-08",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 80.0,
+          "profit": 12.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2022-09-24",
+        "financial_year": "2021-22",
+        "data": {
+          "revenue": 95.0,
+          "profit": 140.0,
+          "unit": "lakh",
+          "note": "Includes one-time gain on sale of intellectual property"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2023-09-29",
+        "financial_year": "2022-23",
+        "data": {
+          "revenue": 110.0,
+          "profit": 18.0,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-06.json": {
+    "company": {
+      "name": "Godavari Organic Feeds Private Limited",
+      "cin": "U15331TS2018PTC126543",
+      "incorporated": "2018-09-01",
+      "state": "Telangana",
+      "industry": "Animal Nutrition"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2018-09-01",
+        "financial_year": "2018-19",
+        "data": {
+          "directors_appointed": [
+            "Srinivas Reddy",
+            "Kavitha Rao"
+          ],
+          "paid_up_capital_lakh": 12.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2019-10-10",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": 48.0,
+          "profit": 2.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "CHG-1",
+        "filed_on": "2020-01-15",
+        "financial_year": "2019-20",
+        "data": {
+          "lender": "Kisan Vikas Bank",
+          "amount": 60.0,
+          "unit": "lakh",
+          "event_date": "2020-01-05"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2020-11-20",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": "N/A",
+          "profit": 6.1,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "XYZ-99",
+        "filed_on": "2021-03-04",
+        "financial_year": "2020-21",
+        "data": {
+          "note": "Legacy paper scan imported"
+        }
+      },
+      {
+        "id": "F006",
+        "form": "CHG-4",
+        "filed_on": "2021-08-12",
+        "financial_year": "2021-22",
+        "data": {
+          "lender": "Kisan Vikas Bank",
+          "amount": 35.0,
+          "unit": "lakh",
+          "event_date": "2021-08-01"
+        }
+      },
+      {
+        "id": "F007",
+        "form": "AOC-4",
+        "filed_on": "2021-10-15",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 92.0,
+          "profit": 8.4,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-07.json": {
+    "company": {
+      "name": "Chambal Ceramics Private Limited",
+      "cin": "U26911GJ2018PTC104567",
+      "incorporated": "2018-07-09",
+      "state": "Gujarat",
+      "industry": "Ceramics & Tiles"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2018-07-09",
+        "financial_year": "2018-19",
+        "data": {
+          "directors_appointed": [
+            "Alpesh Patel",
+            "Hetal Shah"
+          ],
+          "paid_up_capital_lakh": 18.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2019-09-20",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": 70.0,
+          "profit": 4.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "CHG-1",
+        "filed_on": "2020-02-01",
+        "financial_year": "2019-20",
+        "data": {
+          "lender": "Saurashtra Bank",
+          "amount": 40.0,
+          "unit": "lakh",
+          "event_date": "2020-01-20"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2020-10-15",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 115.0,
+          "profit": 9.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "CHG-4",
+        "filed_on": "2021-06-10",
+        "financial_year": "2021-22",
+        "data": {
+          "lender": "Saurashtra Bank",
+          "amount": 65.0,
+          "unit": "lakh",
+          "event_date": "2021-05-30"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2021-09-28",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 148.0,
+          "profit": 13.5,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-08.json": {
+    "company": {
+      "name": "Aravalli Solar Grids Private Limited",
+      "cin": "U40106RJ2019PTC065812",
+      "incorporated": "2019-06-05",
+      "state": "Rajasthan",
+      "industry": "Renewable Energy"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2019-06-05",
+        "financial_year": "2019-20",
+        "data": {
+          "directors_appointed": [
+            "Vikram Rathore",
+            "Meenakshi Joshi"
+          ],
+          "paid_up_capital_lakh": 25.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2020-12-10",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 55.0,
+          "profit": -8.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2021-09-28",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 130.0,
+          "profit": 10.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2021-10-14",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 142.0,
+          "profit": 11.2,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2022-09-30",
+        "financial_year": "2021-22",
+        "data": {
+          "revenue": -190.0,
+          "profit": 15.0,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-09.json": {
+    "company": {
+      "name": "Narmada Agro Instruments Private Limited",
+      "cin": "U29210MP2018PTC045112",
+      "incorporated": "2018-05-14",
+      "state": "Madhya Pradesh",
+      "industry": "Agricultural Machinery"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2018-05-14",
+        "financial_year": "2018-19",
+        "data": {
+          "directors_appointed": [
+            "Raghav Kulkarni",
+            "Sunita Deshmukh"
+          ],
+          "paid_up_capital_lakh": 5.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2019-09-20",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": 42.5,
+          "profit": -4.2,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "MGT-7",
+        "filed_on": "2019-10-12",
+        "financial_year": "2018-19",
+        "data": {
+          "shareholders": 2
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2020-11-15",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 98.0,
+          "profit": 6.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "MGT-7",
+        "filed_on": "2020-11-28",
+        "financial_year": "2019-20",
+        "data": {
+          "shareholders": 2
+        }
+      },
+      {
+        "id": "F006",
+        "form": "CHG-1",
+        "filed_on": "2021-02-10",
+        "financial_year": "2020-21",
+        "data": {
+          "lender": "Satpura Cooperative Bank",
+          "amount": 50.0,
+          "unit": "lakh",
+          "event_date": "2021-01-25"
+        }
+      },
+      {
+        "id": "F007",
+        "form": "AOC-4",
+        "filed_on": "2021-10-05",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 1.65,
+          "profit": 0.14,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F008",
+        "form": "MGT-7",
+        "filed_on": "2021-10-20",
+        "financial_year": "2020-21",
+        "data": {
+          "shareholders": 2
+        }
+      },
+      {
+        "id": "F009",
+        "form": "AOC-4",
+        "filed_on": "2022-09-25",
+        "financial_year": "2021-22",
+        "data": {
+          "revenue": 2.4,
+          "profit": 0.28,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F010",
+        "form": "MGT-7",
+        "filed_on": "2022-10-14",
+        "financial_year": "2021-22",
+        "data": {
+          "shareholders": 2
+        }
+      },
+      {
+        "id": "F011",
+        "form": "CHG-4",
+        "filed_on": "2023-03-18",
+        "financial_year": "2022-23",
+        "data": {
+          "lender": "Satpura Cooperative Bank",
+          "amount": 50.0,
+          "unit": "lakh",
+          "event_date": "2023-03-02"
+        }
+      },
+      {
+        "id": "F012",
+        "form": "AOC-4",
+        "filed_on": "2023-09-30",
+        "financial_year": "2022-23",
+        "data": {
+          "revenue": 3.1,
+          "profit": 0.41,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F013",
+        "form": "MGT-7",
+        "filed_on": "2023-10-19",
+        "financial_year": "2022-23",
+        "data": {
+          "shareholders": 2
+        }
+      }
+    ]
+  },
+  "test-10.json": {
+    "company": {
+      "name": "Kaveri Cold Chain LLP",
+      "cin": "AAZ-4419",
+      "incorporated": "2024-01-10",
+      "state": "Tamil Nadu",
+      "industry": "Cold Storage & Logistics"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2024-01-10",
+        "financial_year": "2023-24",
+        "data": {
+          "directors_appointed": [
+            "Karthik Subramanian",
+            "Divya Menon"
+          ],
+          "paid_up_capital_lakh": 10.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2024-10-22",
+        "financial_year": "2023-24",
+        "data": {
+          "revenue": 12.4,
+          "profit": -1.8,
+          "unit": "lakh"
+        }
+      }
+    ]
+  }
+}

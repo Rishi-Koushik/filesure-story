@@ -1,0 +1,704 @@
+{
+  "test-01.json": {
+    "company": {
+      "name": "Konkan Marine Foods Private Limited",
+      "cin": "U15122GA2019PTC014122",
+      "incorporated": "2019-04-12",
+      "state": "Goa",
+      "industry": "Seafood Processing"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2019-04-12",
+        "financial_year": "2019-20",
+        "data": {
+          "directors_appointed": [
+            "Rohan Naik",
+            "Meera Kamat"
+          ],
+          "paid_up_capital_lakh": 12.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2020-10-18",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 78.0,
+          "profit": 6.4,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "MGT-7",
+        "filed_on": "2020-11-02",
+        "financial_year": "2019-20",
+        "data": {
+          "shareholders": 2
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2021-09-25",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 1.35,
+          "profit": 0.12,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "MGT-7",
+        "filed_on": "2021-10-10",
+        "financial_year": "2020-21",
+        "data": {
+          "shareholders": 2
+        }
+      },
+      {
+        "id": "F006",
+        "form": "AOC-4",
+        "filed_on": "2022-09-28",
+        "financial_year": "2021-22",
+        "data": {
+          "revenue": 1.92,
+          "profit": 0.21,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F007",
+        "form": "MGT-7",
+        "filed_on": "2022-10-14",
+        "financial_year": "2021-22",
+        "data": {
+          "shareholders": 2
+        }
+      }
+    ]
+  },
+  "test-02.json": {
+    "company": {
+      "name": "Zanskar Cold Storage Private Limited",
+      "cin": "U63020LA2018PTC004123",
+      "incorporated": "2018-04-20",
+      "state": "Ladakh",
+      "industry": "Warehousing"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2018-04-20",
+        "financial_year": "2018-19",
+        "data": {
+          "directors_appointed": [
+            "Tenzin Norbu",
+            "Stanzin Dolma"
+          ],
+          "paid_up_capital_lakh": 16.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2019-09-18",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": 62.0,
+          "profit": 5.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2020-10-12",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 88.0,
+          "profit": 7.1,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2020-11-01",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 96.0,
+          "profit": 8.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2021-09-25",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 110.0,
+          "profit": 9.2,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2021-09-25",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 110.0,
+          "profit": 9.2,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-03.json": {
+    "company": {
+      "name": "Brahmaputra Bamboo Crafts LLP",
+      "cin": "ABB-9012",
+      "incorporated": "2023-12-01",
+      "state": "Assam",
+      "industry": "Handicrafts & Furniture"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2023-12-01",
+        "financial_year": "2023-24",
+        "data": {
+          "directors_appointed": [
+            "Bikash Das",
+            "Pori Baruah"
+          ],
+          "paid_up_capital_lakh": 4.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2024-09-18",
+        "financial_year": "2023-24",
+        "data": {
+          "revenue": 14.2,
+          "profit": 1.1,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-04.json": {
+    "company": {
+      "name": "Tapti Cotton Ginning Private Limited",
+      "cin": "U17110GJ2016PTC092110",
+      "incorporated": "2016-05-10",
+      "state": "Gujarat",
+      "industry": "Cotton Processing"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2016-05-10",
+        "financial_year": "2016-17",
+        "data": {
+          "directors_appointed": [
+            "Kiran Desai",
+            "Neha Mehta"
+          ],
+          "paid_up_capital_lakh": 22.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2017-09-20",
+        "financial_year": "2016-17",
+        "data": {
+          "revenue": 180.0,
+          "profit": 12.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "CHG-1",
+        "filed_on": "2018-03-14",
+        "financial_year": "2017-18",
+        "data": {
+          "lender": "Navsari Urban Bank",
+          "amount": 75.0,
+          "unit": "lakh",
+          "event_date": "2018-03-01"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "CHG-4",
+        "filed_on": "2020-02-20",
+        "financial_year": "2019-20",
+        "data": {
+          "lender": "Navsari Urban Bank",
+          "amount": 75.0,
+          "unit": "lakh",
+          "event_date": "2017-02-10"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2018-09-25",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 220.0,
+          "profit": 16.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F006",
+        "form": "AOC-4",
+        "filed_on": "2019-09-27",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": 265.0,
+          "profit": 21.0,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-05.json": {
+    "company": {
+      "name": "Mahanadi Paper Mills Private Limited",
+      "cin": "U21010CG2016PTC007411",
+      "incorporated": "2016-07-04",
+      "state": "Chhattisgarh",
+      "industry": "Paper & Packaging"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2016-07-04",
+        "financial_year": "2016-17",
+        "data": {
+          "directors_appointed": [
+            "Sandeep Agrawal",
+            "Neha Gupta"
+          ],
+          "paid_up_capital_lakh": 25.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2017-09-20",
+        "financial_year": "2016-17",
+        "data": {
+          "revenue": 120.0,
+          "profit": 9.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "CHG-1",
+        "filed_on": "2018-02-10",
+        "financial_year": "2017-18",
+        "data": {
+          "lender": "Raipur Commercial Bank",
+          "amount": 80.0,
+          "unit": "lakh",
+          "event_date": "2018-01-28"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2018-09-25",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 195.0,
+          "profit": 15.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "CHG-4",
+        "filed_on": "2020-03-10",
+        "financial_year": "2019-20",
+        "data": {
+          "lender": "Raipur Commercial Bank",
+          "amount": 80.0,
+          "unit": "lakh",
+          "event_date": "2020-02-28"
+        }
+      },
+      {
+        "id": "F006",
+        "form": "AOC-4",
+        "filed_on": "2020-10-15",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 240.0,
+          "profit": 20.5,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-06.json": {
+    "company": {
+      "name": "Chilika Aquafarms Private Limited",
+      "cin": "U05004OD2017PTC026789",
+      "incorporated": "2017-08-01",
+      "state": "Odisha",
+      "industry": "Aquaculture"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2017-08-01",
+        "financial_year": "2017-18",
+        "data": {
+          "directors_appointed": [
+            "Subhash Mohanty",
+            "Priya Jena"
+          ],
+          "paid_up_capital_lakh": 10.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2018-09-18",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 50.0,
+          "profit": 4.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2020-10-12",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 110.0,
+          "profit": 9.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2021-01-20",
+        "financial_year": "2019-20",
+        "revised": true,
+        "data": {
+          "revenue": 124.0,
+          "profit": 7.8,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2021-09-30",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 152.0,
+          "profit": 13.0,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-07.json": {
+    "company": {
+      "name": "Palar Footwear Private Limited",
+      "cin": "U19201TN2017PTC119002",
+      "incorporated": "2017-03-10",
+      "state": "Tamil Nadu",
+      "industry": "Footwear Manufacturing"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2017-03-10",
+        "financial_year": "2016-17",
+        "data": {
+          "directors_appointed": [
+            "Murugan S",
+            "Priya Krishnan"
+          ],
+          "paid_up_capital_lakh": 9.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2018-09-22",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 72.0,
+          "profit": 6.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2019-09-28",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": "missing",
+          "profit": 9.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "DIR-12",
+        "filed_on": "2020-02-14",
+        "financial_year": "2019-20",
+        "data": {
+          "director_resigned": "Arun Kumar",
+          "event_date": "2020-02-01"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2020-11-18",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 118.0,
+          "profit": 10.2,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-08.json": {
+    "company": {
+      "name": "Indus Water Systems Private Limited",
+      "cin": "U41000HR2019PTC081234",
+      "incorporated": "2019-09-12",
+      "state": "Haryana",
+      "industry": "Water Treatment"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2019-09-12",
+        "financial_year": "2019-20",
+        "data": {
+          "directors_appointed": [
+            "Rajesh Hooda",
+            "Anita Malik"
+          ],
+          "paid_up_capital_lakh": 14.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2020-11-10",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 38.0,
+          "profit": 2.1,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "MGT-7",
+        "filed_on": "2020-11-25",
+        "financial_year": "2019-20",
+        "data": {
+          "shareholders": 1
+        }
+      },
+      {
+        "id": "F004",
+        "form": "CHG-1",
+        "filed_on": "2021-01-15",
+        "financial_year": "2020-21",
+        "data": {
+          "lender": "Ambala Finance Corp",
+          "amount": 50.0,
+          "unit": "lakh",
+          "event_date": "2021-01-05"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "CHG-4",
+        "filed_on": "2022-04-20",
+        "financial_year": "2022-23",
+        "data": {
+          "lender": "Ambala Finance Corp",
+          "amount": 75.0,
+          "unit": "lakh",
+          "event_date": "2022-04-10"
+        }
+      },
+      {
+        "id": "F006",
+        "form": "AOC-4",
+        "filed_on": "2021-09-29",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 90.0,
+          "profit": 7.5,
+          "unit": "lakh"
+        }
+      }
+    ]
+  },
+  "test-09.json": {
+    "company": {
+      "name": "Shivalik Robotics Private Limited",
+      "cin": "U72200UK2020PTC011234",
+      "incorporated": "2020-01-15",
+      "state": "Uttarakhand",
+      "industry": "Industrial Automation"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2020-01-15",
+        "financial_year": "2019-20",
+        "data": {
+          "directors_appointed": [
+            "Siddharth Joshi",
+            "Anjali Rawat"
+          ],
+          "paid_up_capital_lakh": 30.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2020-11-22",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 0.0,
+          "profit": -6.5,
+          "unit": "lakh",
+          "note": "Pre-revenue R&D phase"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2021-10-02",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 140.0,
+          "profit": 15.0,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2022-09-29",
+        "financial_year": "2021-22",
+        "data": {
+          "revenue": 142.0,
+          "profit": -4.0,
+          "unit": "lakh",
+          "note": "Expanded engineering team"
+        }
+      }
+    ]
+  },
+  "test-10.json": {
+    "company": {
+      "name": "Vindhya Stone Crushers Private Limited",
+      "cin": "U14102MP2017PTC043881",
+      "incorporated": "2017-06-20",
+      "state": "Madhya Pradesh",
+      "industry": "Mining & Aggregates"
+    },
+    "filings": [
+      {
+        "id": "F001",
+        "form": "INC-1",
+        "filed_on": "2017-06-20",
+        "financial_year": "2017-18",
+        "data": {
+          "directors_appointed": [
+            "Ajay Tiwari",
+            "Deepak Verma"
+          ],
+          "paid_up_capital_lakh": 15.0
+        }
+      },
+      {
+        "id": "F002",
+        "form": "AOC-4",
+        "filed_on": "2018-09-22",
+        "financial_year": "2017-18",
+        "data": {
+          "revenue": 95.0,
+          "profit": 8.2,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F003",
+        "form": "AOC-4",
+        "filed_on": "2019-09-29",
+        "financial_year": "2018-19",
+        "data": {
+          "revenue": 160.0,
+          "profit": 14.5,
+          "unit": "lakh"
+        }
+      },
+      {
+        "id": "F004",
+        "form": "AOC-4",
+        "filed_on": "2020-11-15",
+        "financial_year": "2019-20",
+        "data": {
+          "revenue": 210.0,
+          "profit": 19.0,
+          "unit": "crore"
+        }
+      },
+      {
+        "id": "F005",
+        "form": "AOC-4",
+        "filed_on": "2021-10-05",
+        "financial_year": "2020-21",
+        "data": {
+          "revenue": 245.0,
+          "profit": 22.0,
+          "unit": "lakh"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "test-01.json": {
+    "mistakes": [],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F004",
+        "note": "Unit switches from lakh to crore starting 2020-21; values (1.35 crore = 135 lakh) are completely consistent."
+      }
+    ],
+    "financials_in_lakh": {
+      "2019-20": {
+        "sales": 78.0,
+        "profit": 6.4
+      },
+      "2020-21": {
+        "sales": 135.0,
+        "profit": 12.0
+      },
+      "2021-22": {
+        "sales": 192.0,
+        "profit": 21.0
+      }
+    }
+  },
+  "test-02.json": {
+    "mistakes": [
+      {
+        "filing_id": "F003 / F004",
+        "what_is_wrong": "Two conflicting AOC-4 filings for 2019-20, neither marked revised.",
+        "correct_value": "cannot be known"
+      },
+      {
+        "filing_id": "F005",
+        "what_is_wrong": "Exact duplicate filing with reused ID F005.",
+        "correct_value": "keep one, remove duplicate"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2018-19": {
+        "sales": 62.0,
+        "profit": 5.0
+      },
+      "2019-20": {
+        "sales": null,
+        "profit": null
+      },
+      "2020-21": {
+        "sales": 110.0,
+        "profit": 9.2
+      }
+    }
+  },
+  "test-03.json": {
+    "mistakes": [],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F002",
+        "note": "Short first financial year (Dec 2023 to Mar 2024) with only 2 total filings."
+      }
+    ],
+    "financials_in_lakh": {
+      "2023-24": {
+        "sales": 14.2,
+        "profit": 1.1
+      }
+    }
+  },
+  "test-04.json": {
+    "mistakes": [
+      {
+        "filing_id": "F004",
+        "what_is_wrong": "Impossible event_date: loan repayment dated 2017-02-10 is before the loan was registered (2018-03-01).",
+        "correct_value": "likely 2020-02-10 (filed 2020-02-20), exact date cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2016-17": {
+        "sales": 180.0,
+        "profit": 12.0
+      },
+      "2017-18": {
+        "sales": 220.0,
+        "profit": 16.5
+      },
+      "2018-19": {
+        "sales": 265.0,
+        "profit": 21.0
+      }
+    }
+  },
+  "test-05.json": {
+    "mistakes": [
+      {
+        "filing_id": null,
+        "what_is_wrong": "Missing AOC-4 accounts for 2018-19.",
+        "correct_value": "cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2016-17": {
+        "sales": 120.0,
+        "profit": 9.5
+      },
+      "2017-18": {
+        "sales": 195.0,
+        "profit": 15.0
+      },
+      "2018-19": {
+        "sales": null,
+        "profit": null
+      },
+      "2019-20": {
+        "sales": 240.0,
+        "profit": 20.5
+      }
+    }
+  },
+  "test-06.json": {
+    "mistakes": [
+      {
+        "filing_id": null,
+        "what_is_wrong": "Missing AOC-4 accounts for financial year 2018-19.",
+        "correct_value": "cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F004",
+        "note": "Two AOC-4 filings for 2019-20, but F004 is marked revised: true, legitimately replacing F003."
+      }
+    ],
+    "financials_in_lakh": {
+      "2017-18": {
+        "sales": 50.0,
+        "profit": 4.0
+      },
+      "2018-19": {
+        "sales": null,
+        "profit": null
+      },
+      "2019-20": {
+        "sales": 124.0,
+        "profit": 7.8
+      },
+      "2020-21": {
+        "sales": 152.0,
+        "profit": 13.0
+      }
+    }
+  },
+  "test-07.json": {
+    "mistakes": [
+      {
+        "filing_id": "F003",
+        "what_is_wrong": "Unreadable revenue string ('missing') instead of a number.",
+        "correct_value": "cannot be known"
+      },
+      {
+        "filing_id": "F004",
+        "what_is_wrong": "Director 'Arun Kumar' resigned without any prior appointment filing.",
+        "correct_value": "cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2017-18": {
+        "sales": 72.0,
+        "profit": 6.0
+      },
+      "2018-19": {
+        "sales": null,
+        "profit": 9.5
+      },
+      "2019-20": {
+        "sales": 118.0,
+        "profit": 10.2
+      }
+    }
+  },
+  "test-08.json": {
+    "mistakes": [
+      {
+        "filing_id": "F003",
+        "what_is_wrong": "Impossible shareholder count: 1 shareholder for an active Private Limited company (minimum is 2).",
+        "correct_value": "cannot be known"
+      },
+      {
+        "filing_id": "F005",
+        "what_is_wrong": "Loan repayment (75.0 lakh) exceeds the registered loan amount (50.0 lakh).",
+        "correct_value": "cannot be known"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2019-20": {
+        "sales": 38.0,
+        "profit": 2.1
+      },
+      "2020-21": {
+        "sales": 90.0,
+        "profit": 7.5
+      }
+    }
+  },
+  "test-09.json": {
+    "mistakes": [],
+    "looks_wrong_but_correct": [
+      {
+        "filing_id": "F002",
+        "note": "Zero revenue with a loss is valid for a pre-revenue startup in its first ~10 weeks."
+      },
+      {
+        "filing_id": "F004",
+        "note": "Sales grew slightly (140.0 to 142.0 lakh) while profit flipped to a loss (-4.0 lakh); documented hiring expansion."
+      }
+    ],
+    "financials_in_lakh": {
+      "2019-20": {
+        "sales": 0.0,
+        "profit": -6.5
+      },
+      "2020-21": {
+        "sales": 140.0,
+        "profit": 15.0
+      },
+      "2021-22": {
+        "sales": 142.0,
+        "profit": -4.0
+      }
+    }
+  },
+  "test-10.json": {
+    "mistakes": [
+      {
+        "filing_id": "F004",
+        "what_is_wrong": "Wrong unit label: 'crore' instead of 'lakh' (100x too large relative to adjacent years).",
+        "correct_value": "revenue: 210.0 lakh, profit: 19.0 lakh"
+      }
+    ],
+    "looks_wrong_but_correct": [],
+    "financials_in_lakh": {
+      "2017-18": {
+        "sales": 95.0,
+        "profit": 8.2
+      },
+      "2018-19": {
+        "sales": 160.0,
+        "profit": 14.5
+      },
+      "2019-20": {
+        "sales": 210.0,
+        "profit": 19.0
+      },
+      "2020-21": {
+        "sales": 245.0,
+        "profit": 22.0
+      }
+    }
+  }
+}

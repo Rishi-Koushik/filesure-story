@@ -1,0 +1,22 @@
+{
+  "name": "filesure-story",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "story": "node src/cli.ts",
+    "build": "node scripts/build.ts",
+    "bank": "node scripts/make-story-bank.ts",
+    "check": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist": "^6.0.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}
